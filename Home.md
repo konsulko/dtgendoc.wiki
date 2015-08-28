@@ -11,3 +11,7 @@ dtgendoc is a proof-of-concept tool to demonstrate automatic generation of web p
 [Generic PHY Binding](https://github.com/konsulko/dtgendoc/wiki/Home/phy-bindings)
 
 [TI PHY Binding](https://github.com/konsulko/dtgendoc/wiki/Home/ti-phy)
+
+## eeprom.txt vs. eeprom.yaml
+
+![eeprom.txt vs. eeprom.yaml](eeprom-txt-vs-eeprom-yaml.png)
