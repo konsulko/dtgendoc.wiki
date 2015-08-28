@@ -14,4 +14,4 @@ dtgendoc is a proof-of-concept tool to demonstrate automatic generation of web p
 
 ## eeprom.txt vs. eeprom.yaml
 
-![eeprom.txt vs. eeprom.yaml](eeprom-txt-vs-eeprom-yaml.png)
+![eeprom.txt vs. eeprom.yaml](https://github.com/konsulko/dtgendoc/wiki/eeprom-txt-vs-eeprom-yaml.png)
