@@ -4,4 +4,10 @@ dtgendoc is a proof-of-concept tool to demonstrate automatic generation of web p
 
 ## example output
 
+[Skeleton Device Example](https://github.com/konsulko/dtgendoc/wiki/Home/skeleton)
 
+[EEPROM (I2C) Binding](https://github.com/konsulko/dtgendoc/wiki/Home/eeprom)
+
+[Generic PHY Binding](https://github.com/konsulko/dtgendoc/wiki/Home/phy-bindings)
+
+[TI PHY Binding](https://github.com/konsulko/dtgendoc/wiki/Home/ti-phy)
